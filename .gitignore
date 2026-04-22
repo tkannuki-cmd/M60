@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# secrets
+.env
+seen_usedcars.json
+seen_usedcars_newonly.json
